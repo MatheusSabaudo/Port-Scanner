@@ -1,5 +1,3 @@
-# Port-Scanner
-
 # Python Port Scanner
 
 A simple **TCP port scanner written in Python** that scans the first 1000 ports of a target host using IPv4 sockets.
